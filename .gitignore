@@ -1,0 +1,25 @@
+# Fichiers compilés
+bin/
+*.class
+
+# Fichiers de persistance (générés à l'exécution)
+bibliotheque.dat
+bibliotheque.dat.bak
+bibliotheque.dat.tmp
+
+# Logs
+bibliotheque.log
+*.log
+
+# macOS
+.DS_Store
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
